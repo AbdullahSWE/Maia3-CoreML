@@ -1,6 +1,6 @@
 # Maia3-CoreML
 
-Unofficial Core ML (fp16) conversion of [Maia-3](https://github.com/CSSLab/maia3) — a human-like chess move prediction engine by CSSLab (University of Toronto). Not affiliated with the Maia-3 authors.
+Unofficial Core ML (fp16) conversion of [Maia-3](https://github.com/CSSLab/maia3) a human-like chess move prediction engine by CSSLab (University of Toronto). Not affiliated with the Maia-3 authors.
 
 ## Models
 
@@ -18,9 +18,9 @@ All four were converted with `coremltools==9.0` from the official `maia3` PyTorc
 ## What the model outputs
 
 Each model outputs:
-- **Move logits** — a score for each of 4,352 possible UCI moves
-- **WDL (win/draw/loss)** — predicted outcome probabilities
-- **Ponder** — an auxiliary thinking-time-related prediction
+- **Move logits**: a score for each of 4,352 possible UCI moves
+- **WDL (win/draw/loss)**: predicted outcome probabilities
+- **Ponder**: an auxiliary thinking-time-related prediction
 
 `maia3_moves.json` is the index → UCI move lookup table (shared across all four models — load it once).
 
